@@ -1,0 +1,30 @@
+   * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Inter, Arial, sans-serif; background: #fafafa; color: #333; }
+    main {
+      width: min(520px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: 32px;
+      background: #fff;
+      border: 1px solid #e8e8e8;
+      border-radius: 32px;
+    }
+    h1 { color: #100c5c; margin-bottom: 24px; }
+    dl div {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid #eee;
+    }
+    dt { color: #777; }
+    dd { font-weight: 600; text-align: right; }
+    button {
+      margin-top: 24px;
+      padding: 16px 24px;
+      border: 0;
+      border-radius: 14px;
+      background: #f04a1d;
+      color: #fff;
+      font: 600 16px Inter, Arial, sans-serif;
+      cursor: pointer;
+    }
